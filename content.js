@@ -181,7 +181,7 @@ function insertIntoFocusedEditor(code) {
 
 // === Gemini Request Handler ===
 chrome.runtime.onMessage.addListener(async (message) => {
-  const apiKey = "AIzaSyB7VvfFZMxQhmjIeIaKbx9ssGcwSHIDTx8"; // replace
+  const apiKey = ""; // replace
   const model = "models/gemini-2.5-flash";
 
   if (message.type === "openField") {
