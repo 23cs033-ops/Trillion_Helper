@@ -1,0 +1,14 @@
+#trillion-helper-popup {
+  position: fixed;
+  top: 60px;
+  left: 20px;
+  max-width: 400px;
+  background: #fff;
+  color: #000;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  z-index: 9999;
+  padding: 16px;
+  font-family: sans-serif;
+}

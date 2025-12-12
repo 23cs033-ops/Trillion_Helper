@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "TrillionHelper",
+  "version": "1.0",
+  "description": "Right-click to ask Gemini and see answers in a popup.",
+  "permissions": ["contextMenus", "scripting", "activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_icon": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon16.png",
+    "128": "icons/icon16.png"
+  },
+    "default_title": "TrillionHelper"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  "icons": {
+  "16": "icons/icon16.png",
+  "48": "icons/icon16.png",
+  "128": "icons/icon16.png"
+},
+  "web_accessible_resources": [
+    {
+      "resources": ["styles.css"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
